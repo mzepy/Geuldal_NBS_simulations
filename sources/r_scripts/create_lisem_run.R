@@ -742,7 +742,7 @@ create_lisem_run <- function(
           inp_file = inp_file,
           evdate = standard_ev[i],
           start_time = "000:0000", #fixed for all standard events
-          end_time = "000:1440", #fixed for all standard events
+          end_time = if (con_type == "wrlstoch48") "000:3600" else "000:1440", # 60u STOWA-venster voor stochasten, anders 24u # end_time = "000:1440", #fixed for all standard events
           resolution = resolution,
           do_ndvi_run = do_ndvi,
           run_type = run_type,
