@@ -26,6 +26,6 @@ wrlstoch48,rain,KORT_65mm
 wrlstoch48,rain,KORT_75mm
 wrlstoch48,rain,KORT_105mm
 wrlstoch48,rain,KORT_140mm
-wrlstoch48,inith,ih30
+wrlstoch48,inith,ih50
 wrlstoch48,inith,ih65
-wrlstoch48,inith,ih1000
+wrlstoch48,inith,ih100
