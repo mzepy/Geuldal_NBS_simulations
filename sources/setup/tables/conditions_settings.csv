@@ -29,3 +29,14 @@ wrlstoch48,rain,KORT_140mm
 wrlstoch48,inith,ih50
 wrlstoch48,inith,ih65
 wrlstoch48,inith,ih100
+wrl_studie_droog,rain,HOOG_75mm
+wrl_studie_droog,rain,HOOG_105mm
+wrl_studie_droog,rain,HOOG_140mm
+wrl_studie_droog,inith,ih100
+wrl_studie_middel,rain,HOOG_65mm
+wrl_studie_middel,inith,ih65
+wrl_studie_nat,rain,HOOG_30mm
+wrl_studie_nat,rain,HOOG_45mm
+wrl_studie_nat,rain,HOOG_55mm
+wrl_studie_nat,rain,HOOG_65mm
+wrl_studie_nat,inith,ih50
